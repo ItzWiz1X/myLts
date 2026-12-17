@@ -22,9 +22,11 @@ public static class ShellSort
                 int j = i;
                 while (j >= gap)
                 {
+                    Comparisons++; // каждое вычисление a[j - gap] > temp (и «да», и «нет»)
                     if (a[j - gap] > temp)
                     {
                         a[j] = a[j - gap];
+                        Writes++; // сдвиг
                         j -= gap;
                     }
                     else
@@ -35,6 +37,7 @@ public static class ShellSort
                 if (j != i)
                 {
                     a[j] = temp;
+                    Writes++; // постановка на место (только если был сдвиг)
                 }
             }
         }
