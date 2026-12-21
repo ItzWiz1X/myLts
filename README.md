@@ -86,7 +86,7 @@ dotnet run -c Release -- gaps --seq primes --n 20
 dotnet run -c Release -- count --data duplicates --seq div2,div3,ciura --sizes 1024,4096,16384,65536 --seeds 11,29,47
 ```
 
-Результат — CSV в `results/`. Далее: импортировать в общую таблицу, посчитать медианы по трём seed, построить три графика (сравнения, записи, время от размера), сверь с командой D и записать вывод.
+[CSV с результатами](<materials/shell/src/ShellSortLab/results/counts_duplicates_20261218-005208.csv>)
 
 ## Результаты проверки
 
